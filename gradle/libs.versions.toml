@@ -18,7 +18,11 @@ material = { group = "com.google.android.material", name = "material", version.r
 activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "activityKtx" }
 constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
 gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
+firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version = "34.4.0" }
+firebase-firestore = { group = "com.google.firebase", name = "firebase-firestore" }
+play-services-location = { module = "com.google.android.gms:play-services-location", version = "21.3.0" }
 
 [plugins]
+google-services = { id = "com.google.gms.google-services", version = "4.4.4" }
 android-application = { id = "com.android.application", version.ref = "agp" }
 

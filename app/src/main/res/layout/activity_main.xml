@@ -1,120 +1,79 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
-
-    <EditText
-        android:id="@+id/editTextText4"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:ems="10"
-        android:inputType="text"
-        android:text="UF"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="100dp"
-        tools:layout_editor_absoluteY="642dp" />
-
-    <EditText
-        android:id="@+id/editCEP"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:ems="10"
-        android:inputType="text"
-        android:text="CEP"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="100dp"
-        tools:layout_editor_absoluteY="543dp" />
+    android:orientation="vertical"
+    android:padding="12dp">
 
     <TextView
-        android:id="@+id/txvEndereco"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="TextView"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="100dp"
-        tools:layout_editor_absoluteY="602dp" />
+        android:text="AF Clima com GPS"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnLocalizar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Localizar" />
+
+        <Button
+            android:id="@+id/btnConsultar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Consultar clima" />
+    </LinearLayout>
 
     <TextView
-        android:id="@+id/txvEndereco4"
-        android:layout_width="wrap_content"
+        android:id="@+id/tvLocalizacao"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="TextView"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="57dp"
-        tools:layout_editor_absoluteY="406dp" />
+        android:text="Localização: não capturada" />
 
     <TextView
-        android:id="@+id/txvEndereco2"
-        android:layout_width="wrap_content"
+        android:id="@+id/tvClima"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Projeto 1"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="100dp"
-        tools:layout_editor_absoluteY="504dp" />
+        android:text="Clima: sem consulta" />
 
     <EditText
-        android:id="@+id/editTítulo"
-        android:layout_width="wrap_content"
+        android:id="@+id/etObservacao"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:ems="10"
-        android:inputType="text"
-        android:text="Titulo"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="57dp"
-        tools:layout_editor_absoluteY="218dp" />
+        android:hint="Observação pessoal"
+        android:inputType="text" />
 
-    <EditText
-        android:id="@+id/editTexto"
+    <CheckBox
+        android:id="@+id/cbFavorito"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:ems="10"
-        android:inputType="text"
-        android:text="Texto"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="57dp"
-        tools:layout_editor_absoluteY="279dp" />
-
-    <EditText
-        android:id="@+id/edtID"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:ems="10"
-        android:inputType="text"
-        android:text="ID"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="57dp"
-        tools:layout_editor_absoluteY="129dp" />
+        android:text="Favorita / importante" />
 
     <Button
-        android:id="@+id/button"
+        android:id="@+id/btnSalvar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Salvar" />
+
+    <CheckBox
+        android:id="@+id/cbSoFavoritas"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:onClick="GetPost"
-        android:text="Consulta"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="286dp"
-        tools:layout_editor_absoluteY="126dp" />
+        android:text="Só favoritas" />
 
-    <Button
-        android:id="@+id/button2"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Gravar"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="57dp"
-        tools:layout_editor_absoluteY="341dp" />
+    <ListView
+        android:id="@+id/lvConsultas"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
 
-    <TextView
-        android:id="@+id/txvEndereco3"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Projeto 2"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="65dp"
-        tools:layout_editor_absoluteY="92dp" />
-
-</androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>
